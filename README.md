@@ -117,11 +117,12 @@ I am currently studying for a **BSc Honours in Artificial Intelligence and Machi
 - **Mr Muramba** — Lecturer, Department of Computer Science, University of Zimbabwe
 - Client and executive references for the commercial projects above are available upon request.
 
-Direct contact details are intentionally kept off this public profile and can be supplied to verified employers or clients.
+Phone and address details are intentionally kept off this public profile and can be supplied to verified employers or clients.
 
 ## Connect
 
-- [Elza Technologies portfolio](https://trevormhlanga120.github.io/Elza-Tech/)
+- [Elza Technologies](https://elzaaps.com)
+- [Personal portfolio](https://trevormhlanga120.github.io/Elza-Tech/)
 - [LinkedIn](https://www.linkedin.com/in/trevor-mhlanga-470615343)
 - [GitHub](https://github.com/trevormhlanga120)
 - Email: [trevormhlanga506@gmail.com](mailto:trevormhlanga506@gmail.com)
