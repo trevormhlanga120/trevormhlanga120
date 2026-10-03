@@ -112,9 +112,7 @@ I am currently studying for a **BSc Honours in Artificial Intelligence and Machi
 
 ## Professional references
 
-- **Mr M. Munyaradzi** — Lecturer, Department of Computer Science, University of Zimbabwe
-- **Mr T. Rupere** — Chairperson, Department of Computer Science, University of Zimbabwe
-- **Mr Muramba** — Lecturer, Department of Computer Science, University of Zimbabwe
+- Academic references from the Department of Computer Science, University of Zimbabwe, are available upon request.
 - Client and executive references for the commercial projects above are available upon request.
 
 Phone and address details are intentionally kept off this public profile and can be supplied to verified employers or clients.
